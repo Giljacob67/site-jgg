@@ -17,8 +17,8 @@ const editorial = radar.find(({ slug }) => slug === alert.editorialSlug);
       <h1>{alert.title}</h1>
       <p class="article-deck">{alert.description}</p>
       {editorial && <p><a class="agro-text-link" href={`/radar/${editorial.slug}`}>Ler o editorial da JGG →</a></p>}
-      <h2>Situação conferida em {alert.checkedLabel}</h2>
-      <p>{alert.status}</p>
+      <h2>Situação conferida em 30/11/2026</h2>
+      <p>Enviado à sanção presidencial em 16/11/2026. O Congresso registra prazo até 07/12/2026 para sanção ou veto.</p>
       <h2>Principais andamentos</h2>
       <ul>
         {alert.history.map((entry) => <li><time datetime={entry.date}>{entry.label}</time> · {entry.description}</li>)}
@@ -28,6 +28,19 @@ const editorial = radar.find(({ slug }) => slug === alert.editorialSlug);
         <a href={alert.source}>Consultar tramitação no Congresso Nacional ↗</a>
       </aside>
       <div class="article-disclaimer">Conteúdo informativo. Consulte a tramitação para verificar movimentações posteriores à data indicada.</div>
+      <section aria-labelledby="alerta-pl-523-2026">
+        <h2 id="alerta-pl-523-2026">Comissão da Câmara aprova parecer contra a venda casada no crédito rural</h2>
+        <p class="article-date"><time datetime="2026-11-25">25/11/2026</time></p>
+        <p>Em 25 de novembro de 2026, a Comissão de Agricultura da Câmara dos Deputados aprovou o parecer favorável ao PL 523/2026. A proposta veda condicionar a concessão, a renovação, a prorrogação ou a liberação do crédito rural à contratação de produtos ou serviços estranhos à operação. A Comissão de Finanças e Tributação recebeu o projeto no mesmo dia. Em 30 de novembro, ele aguardava designação de relator. O projeto ainda pode mudar durante a tramitação e suas disposições ainda não estão em vigor.</p>
+        <p><strong>Questão prática.</strong> Se a proposta de crédito incluir seguro ou outro serviço, quais documentos mostram se ele cobre um risco da atividade financiada e se sua contratação foi exigida como condição do crédito? A proposta de crédito, a descrição da cobertura e a comunicação que apresenta a exigência permitem conferir essa relação.</p>
+        <aside class="article-sources">
+          <strong>Fontes oficiais</strong>
+          <a href="https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602727">Tramitação do PL 523/2026 na Câmara dos Deputados ↗</a>
+          <a href="https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3082400">Texto do projeto ↗</a>
+        </aside>
+        <p class="article-date">JGG Group · Gilberto Jacob — OAB/PR 17.158 · jgggroup.com.br</p>
+        <p>Conteúdo exclusivamente informativo. Não substitui análise jurídica individualizada.</p>
+      </section>
       <ShareLink path="/agro-alerta" />
       <p><a class="agro-text-link" href="/guias/credito-rural-e-garantias">Consultar guia de crédito rural e garantias →</a></p>
     </article>
