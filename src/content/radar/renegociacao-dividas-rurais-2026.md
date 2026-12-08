@@ -1,103 +1,48 @@
 ---
-title: "Senado aprova novas regras para renegociação de dívidas rurais: o que muda para o produtor?"
-summary: "Ampliação dos beneficiários, condições especiais de financiamento e inclusão de operações com CPR e CCB representam uma oportunidade de reorganização financeira, mas exigem atenção aos critérios legais e às condições contratuais."
+title: "Renegociação de dívidas rurais após a Lei nº 15.577/2026"
+summary: "A lei autoriza linhas para compor dívidas rurais, condicionadas à regulamentação do CMN. Veja como conferir os contratos e o que ficou de fora com os vetos."
 category: Crédito rural
 dateIso: "2026-11-19"
+modifiedDate: "2026-12-08"
 featuredFrom: "2026-11-19"
 status: approved
 level: Editorial
 source: "Editorial JGG Group · Direito Agrário e Crédito Rural"
 sources:
+  - label: "Lei nº 15.577/2026, DOU de 8 de dezembro, seção 1, p. 2"
+    url: "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=08%2F12%2F2026&jornal=515&pagina=2#page=1"
+  - label: "Lei nº 15.577/2026, continuação, p. 3"
+    url: "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=08%2F12%2F2026&jornal=515&pagina=3#page=1"
+  - label: "Mensagem de Veto nº 943/2026, DOU de 8 de dezembro, seção 1, p. 4"
+    url: "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=08%2F12%2F2026&jornal=515&pagina=4#page=1"
   - label: "Tramitação da MP nº 1.376/2026 no Congresso Nacional"
     url: "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175190"
-  - label: "Texto aprovado do PLV nº 16/2026 enviado à sanção"
-    url: "https://legis.senado.gov.br/sdleg-getter/documento/download/72206845-b994-4081-a12c-90a2802a9f2b?disposition=inline&rendition_principal=S"
-  - label: "Notícia original da Agência Senado, de 11 de novembro de 2026"
-    url: "https://www12.senado.leg.br/noticias/materias/2026/11/11/renegociacao-de-dividas-rurais-e-aprovada-pelo-senado-e-vai-a-sancao-presidencial"
 ---
 
-A aprovação, pelo Senado Federal, em 11 de novembro de 2026, do Projeto de Lei de Conversão nº 16/2026, decorrente da Medida Provisória nº 1.376/2026, representa um novo capítulo nas discussões sobre o endividamento rural brasileiro.
+**Atualizado em 8 de dezembro de 2026.** O PLV nº 16/2026, originado da MP nº 1.376/2026, foi sancionado com veto parcial em 7 de dezembro. A Lei nº 15.577/2026 entrou em vigor no dia 8, com a publicação no Diário Oficial da União. A lei autoriza linhas para liquidar ou amortizar determinadas dívidas rurais. A contratação depende da regulamentação do Conselho Monetário Nacional (CMN).
 
-A proposta amplia as possibilidades de composição de dívidas contraídas por produtores afetados por sucessivas adversidades climáticas e perdas econômicas, estabelecendo condições diferenciadas para a reorganização de compromissos financeiros.
+## Quais contratos podem ser examinados pela nova lei?
 
-Para a **JGG Group**, especializada em Direito Agrário e Crédito Rural, a medida merece atenção não apenas pelas condições de financiamento previstas, mas também por seus reflexos sobre a segurança patrimonial, a continuidade da produção e a relação contratual entre produtores e instituições financeiras.
+O art. 1º separa as operações em grupos com requisitos próprios. Entre eles estão operações de custeio, comercialização e industrialização, certas Cédulas de Produto Rural (CPR) com liquidação financeira, parcelas de investimento rural e determinadas operações de capital de giro rural. As exigências variam conforme o tipo de operação, a data da contratação e a situação de pagamento. O art. 6º autoriza instituições financeiras a adquirir determinadas CPR financeiras em atraso, observadas as condições do próprio artigo.
 
-## A ampliação dos beneficiários
+Na regra geral do art. 1º, § 1º, o produtor rural ou a cooperativa de produção agropecuária deve comprovar, por laudo de profissional habilitado, perdas em pelo menos duas safras entre 2019 e 2025, com queda de pelo menos 30% da renda bruta agropecuária esperada para a safra ou atividade financiada. A lei admite perdas por eventos climáticos extremos ou redução nos preços de comercialização dos produtos financiados, conforme o § 2º. A regra excepcional do § 7º exige perdas por eventos climáticos extremos em ao menos três safras e queda de pelo menos 40% da renda esperada. Nas áreas da Sudam, Sudene e Sudeco, os mínimos passam a 25% na regra geral e 35% na excepcional (§ 13). O § 14 admite laudo coletivo nas hipóteses e condições que especifica.
 
-Uma das mudanças relevantes é a extensão das possibilidades de acesso às linhas de crédito.
+## O que ficou de fora com o veto parcial?
 
-O texto aprovado contempla produtores rurais e cooperativas de produção agropecuária que tenham registrado, entre 2019 e 2025, perdas em pelo menos duas safras, com redução mínima de 30% da renda bruta agropecuária esperada, observados os requisitos legais de comprovação.
+A Mensagem nº 943/2026 registra três vetos:
 
-Além de eventos climáticos extremos, como secas, geadas, enchentes e chuvas intensas, a proposta considera determinadas perdas decorrentes da redução dos preços de comercialização dos produtos agropecuários.
+- **Art. 1º, § 10.** Ficou de fora a previsão que estendia à composição de dívidas as condições de risco, juros e limites aplicáveis às operações de investimento dos fundos constitucionais de financiamento.
+- **Art. 1º, § 12.** Ficou de fora a previsão que incluía expressamente operações de crédito, inclusive certas Cédulas de Crédito Bancário (CCB) contratadas até 31 de dezembro de 2025, cujos recursos foram usados para liquidar, amortizar ou renegociar crédito rural ou CPR. Desse modo, o parágrafo aprovado pelo Congresso não serve de base para o enquadramento de uma CCB. A análise de cada operação deve partir das hipóteses que constam da lei publicada e da regulamentação aplicável.
+- **Art. 11.** Foi vetada a revogação expressa da MP nº 1.376/2026. A mensagem fundamenta o veto no art. 62, § 12, da Constituição e afirma que, com a entrada em vigor da lei de conversão, a MP deixa de vigorar como ato autônomo.
 
-Para empreendimentos financiados nas áreas de atuação da Sudam, Sudene ou Sudeco, o texto prevê redução mínima de 25% da renda esperada na regra geral e de 35% na excepcional. A regra excepcional exige perdas por eventos climáticos extremos em pelo menos três safras e, nas demais regiões, redução mínima de 40%.
+## Quando começa a contar o prazo de contratação?
 
-Essa ampliação é significativa porque reconhece que o comprometimento da capacidade financeira do produtor nem sempre decorre exclusivamente de uma quebra física da safra. A deterioração das condições de comercialização também pode comprometer o equilíbrio econômico da atividade.
-
-## Novas condições para reorganizar o passivo rural
-
-O projeto estabelece condições específicas de financiamento, com taxas de juros entre 5% e 12% ao ano, conforme o enquadramento do produtor e a gravidade das perdas.
-
-Os prazos de reembolso poderão alcançar oito anos nas condições gerais e dez anos nas hipóteses de perdas mais severas, com início da amortização do principal após dois anos. Durante esse período inicial, permanece previsto o pagamento dos juros.
-
-Para produtores que não se enquadram no Pronaf ou no Pronamp, os limites previstos podem alcançar R$ 4 milhões nas condições gerais e R$ 8 milhões nas hipóteses excepcionais, observados os requisitos de elegibilidade e os limites cumulativos por mutuário.
-
-O projeto também contempla mecanismos adicionais para operações que ultrapassem os limites das linhas especiais.
-
-É importante destacar que a aprovação legislativa não significa concessão automática de financiamento. A implementação das novas condições dependerá da conclusão do processo legislativo, da regulamentação aplicável e da análise das instituições financeiras.
-
-## CPR e CCB: um avanço que merece atenção especial
-
-Um dos aspectos juridicamente mais relevantes está na abrangência das operações que poderão ser objeto de composição.
-
-O texto aprovado contempla determinadas Cédulas de Produto Rural (CPR) com liquidação financeira e também Cédulas de Crédito Bancário (CCB) cujos recursos tenham sido utilizados para liquidar, amortizar ou renegociar operações de crédito rural ou CPR.
-
-Há, ainda, previsão de mecanismos específicos envolvendo CPR emitidas em favor de instituições financeiras, cooperativas, fornecedores de insumos, cerealistas e outras empresas integrantes da cadeia de comercialização agrícola, desde que observados os requisitos legais.
-
-Essa previsão merece destaque porque parte do endividamento do produtor rural pode estar formalizada em instrumentos contratuais que exigem uma análise mais aprofundada de sua origem e finalidade econômica.
-
-**A natureza e a destinação dos recursos de uma operação podem ser tão importantes quanto o nome do instrumento utilizado para formalizá-la.**
-
-A análise individual dos contratos será fundamental para identificar quais obrigações poderão efetivamente ser abrangidas pelas novas disposições.
-
-## Renegociar não significa simplesmente transferir a dívida para o futuro
-
-Embora a ampliação dos prazos e as condições especiais de juros possam oferecer alternativas relevantes, a renegociação exige planejamento.
-
-Uma operação aparentemente favorável pode produzir consequências importantes quando envolve constituição ou ampliação de garantias, reconhecimento de saldos, substituição de instrumentos contratuais ou reorganização de diferentes obrigações financeiras.
-
-Antes de formalizar uma nova contratação, é indispensável compreender o custo financeiro total, as garantias envolvidas, o cronograma de pagamentos e a compatibilidade das prestações com a capacidade produtiva e econômica do empreendimento.
-
-Também é necessário examinar cuidadosamente os efeitos da renegociação sobre eventuais direitos, discussões contratuais e garantias anteriormente constituídas.
-
-O objetivo deve ser a construção de uma estrutura financeira sustentável, e não apenas o adiamento de vencimentos.
-
-## A importância da documentação e do planejamento
-
-O projeto admite, em determinadas hipóteses, a utilização de laudos técnicos coletivos para comprovar perdas de safra ou de renda, o que pode facilitar a demonstração dos prejuízos sofridos por produtores de uma mesma região.
-
-Ainda assim, a comprovação adequada das perdas, a identificação dos contratos abrangidos e a organização da documentação financeira continuarão sendo essenciais.
-
-O produtor deverá avaliar não apenas se atende aos requisitos legais, mas também se as condições oferecidas representam uma alternativa economicamente adequada à realidade de sua atividade.
+Na linha do art. 1º, a lei prevê até 120 dias contados da regulamentação (§ 4º, IV). A linha do art. 2º, para dívidas acima dos limites do art. 1º, e a aquisição de CPR do art. 6º têm previsões próprias de até 120 dias contados da regulamentação, com possibilidade de prorrogação por igual período (art. 2º, § 2º, III, e art. 6º, parágrafo único). A data de publicação da lei é a data de sua vigência. Para identificar o calendário de contratação, a referência indicada nesses dispositivos é a regulamentação.
 
 ## A posição da JGG Group
 
-A sucessão de eventos climáticos adversos, as oscilações de mercado e o aumento dos custos de produção reforçam a necessidade de instrumentos financeiros compatíveis com as particularidades da atividade rural.
+A avaliação deve começar pelo contrato e pelos aditivos. Identificar a origem da dívida, as datas, a situação das parcelas e os documentos das perdas ajuda a verificar se há enquadramento. Na eventual proposta, importa comparar o custo total, o fluxo de pagamentos e as garantias. A lei prevê a possibilidade de rever garantias nas linhas dos arts. 1º e 2º, com redução em caso de excesso ou ampliação quando forem insuficientes para a nova operação (art. 5º, parágrafo único).
 
-A aprovação do projeto representa uma iniciativa relevante nesse contexto. Contudo, sua efetividade dependerá da regulamentação, da disponibilidade das linhas de crédito e das condições concretas oferecidas aos produtores.
+**JGG Group · Gilberto Jacob — OAB/PR 17.158**
 
-**Na avaliação da JGG Group, a preservação da atividade produtiva deve ser o elemento central de qualquer estratégia de reorganização do endividamento rural.**
-
-Renegociar adequadamente significa considerar o ciclo produtivo, a capacidade real de pagamento, a proteção das garantias patrimoniais e a continuidade econômica do empreendimento.
-
-Mais do que encontrar um novo prazo para uma obrigação, é necessário construir condições para que o produtor continue produzindo, investindo e cumprindo seus compromissos de maneira sustentável.
-
-A JGG Group acompanha a evolução da legislação e da regulamentação do crédito rural, com atuação voltada à análise jurídica de operações financeiras, garantias e instrumentos contratuais relacionados ao agronegócio.
-
----
-
-**JGG GROUP — Advocacia Agrária e Crédito Rural**
-
-*Segurança jurídica para quem produz.*
-
-> **Nota de atualização legislativa:** Editorial elaborado com base no texto do PLV nº 16/2026 aprovado pelo Congresso Nacional. Em 19/11/2026, a proposição aguardava sanção presidencial. As condições descritas estão sujeitas à conclusão do processo legislativo e à regulamentação pertinente.
+*Conteúdo exclusivamente informativo. Não substitui análise jurídica individualizada.*

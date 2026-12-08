@@ -17,17 +17,48 @@ const editorial = radar.find(({ slug }) => slug === alert.editorialSlug);
       <h1>{alert.title}</h1>
       <p class="article-deck">{alert.description}</p>
       {editorial && <p><a class="agro-text-link" href={`/radar/${editorial.slug}`}>Ler o editorial da JGG →</a></p>}
-      <h2>Situação conferida em 30/11/2026</h2>
-      <p>Enviado à sanção presidencial em 16/11/2026. O Congresso registra prazo até 07/12/2026 para sanção ou veto.</p>
+      <h2>Situação conferida em {alert.checkedLabel}</h2>
+      <p>O PLV nº 16/2026, originado da MP nº 1.376/2026, foi sancionado em 7 de dezembro. A Lei nº 15.577/2026 entrou em vigor no dia 8, data da publicação. A Presidência vetou os §§ 10 e 12 do art. 1º e o art. 11.</p>
+      <p><strong>Questão prática.</strong> A publicação já permite contratar pelas novas regras? A lei autoriza a criação das linhas, cujas condições dependem de regulamentação do Conselho Monetário Nacional. O prazo de até 120 dias previsto no art. 1º, § 4º, IV, conta da regulamentação, quando se trata da linha desse artigo.</p>
       <h2>Principais andamentos</h2>
       <ul>
         {alert.history.map((entry) => <li><time datetime={entry.date}>{entry.label}</time> · {entry.description}</li>)}
       </ul>
       <aside class="article-sources">
-        <strong>Tramitação oficial</strong>
+        <strong>Fontes oficiais</strong>
         <a href={alert.source}>Consultar tramitação no Congresso Nacional ↗</a>
+        <a href="https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&amp;data=08%2F12%2F2026&amp;jornal=515&amp;pagina=2#page=1">Lei nº 15.577/2026, DOU de 8 de dezembro, seção 1, p. 2 ↗</a>
+        <a href="https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&amp;data=08%2F12%2F2026&amp;jornal=515&amp;pagina=3#page=1">Lei nº 15.577/2026, continuação, p. 3 ↗</a>
+        <a href="https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&amp;data=08%2F12%2F2026&amp;jornal=515&amp;pagina=4#page=1">Mensagem de Veto nº 943/2026, p. 4 ↗</a>
       </aside>
-      <div class="article-disclaimer">Conteúdo informativo. Consulte a tramitação para verificar movimentações posteriores à data indicada.</div>
+      <p class="article-date">JGG Group · Gilberto Jacob — OAB/PR 17.158</p>
+      <div class="article-disclaimer">Conteúdo exclusivamente informativo. Não substitui análise jurídica individualizada.</div>
+      <section aria-labelledby="alerta-borracha-natural-decreto-13198">
+        <h2 id="alerta-borracha-natural-decreto-13198">Decreto institui a Política Nacional de Fomento da Borracha Natural</h2>
+        <p class="article-date"><time datetime="2026-12-08">08/12/2026</time></p>
+        <p>O Decreto nº 13.198, de 7 de dezembro de 2026, instituiu a política federal de fomento à cadeia da borracha natural, que abrange o cultivo de seringueiras e a atividade extrativa. O decreto entrou em vigor em 8 de dezembro, data da publicação.</p>
+        <p><strong>Questão prática.</strong> O decreto já abre uma linha específica de crédito? O acesso a crédito e seguro rural está entre os objetivos da política. O decreto prevê a elaboração do plano Borracha+Verde em 45 dias contados da publicação. O ato em si não abre uma linha de financiamento.</p>
+        <aside class="article-sources">
+          <strong>Fonte oficial</strong>
+          <a href="https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&amp;data=08%2F12%2F2026&amp;jornal=515&amp;pagina=4#page=1">Decreto nº 13.198/2026, arts. 1º a 3º e 7º, DOU de 8 de dezembro, seção 1, p. 4 ↗</a>
+        </aside>
+        <p class="article-date">JGG Group · Gilberto Jacob — OAB/PR 17.158</p>
+        <p>Conteúdo exclusivamente informativo. Não substitui análise jurídica individualizada.</p>
+      </section>
+      <section aria-labelledby="alerta-meu-imovel-rural-car">
+        <h2 id="alerta-meu-imovel-rural-car">Acordo amplia a orientação sobre o Cadastro Ambiental Rural</h2>
+        <p class="article-date"><time datetime="2026-12-07">07/12/2026</time></p>
+        <p>O Ministério da Agricultura e Pecuária (Mapa) e o Ministério da Gestão e da Inovação em Serviços Públicos (MGI) anunciaram, em 7 de dezembro de 2026, um acordo com a CNA e o Senar para divulgar a ferramenta Meu Imóvel Rural e orientar produtores na atualização do Cadastro Ambiental Rural (CAR).</p>
+        <p><strong>Questão prática.</strong> Onde consultar a situação do CAR? O detentor pessoa física com imóvel vinculado ao CPF em uma das bases acessa o Meu Imóvel Rural com a conta GOV.BR, seleciona o imóvel e consulta os dados disponíveis. O acordo prevê orientação. A consulta à plataforma não equivale à validação do cadastro.</p>
+        <aside class="article-sources">
+          <strong>Fontes oficiais</strong>
+          <a href="https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-mgi-e-sistema-cna-firmam-parceria-para-ampliar-acesso-de-produtores-rurais-a-ferramenta-meu-imovel-rural">Comunicado do Mapa de 7 de dezembro de 2026 ↗</a>
+          <a href="https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/mgi-firma-parceria-com-cna-e-senar-para-ampliar-alcance-do-meu-imovel-rural">Comunicado do MGI de 7 de dezembro de 2026 ↗</a>
+          <a href="https://www.gov.br/pt-br/servicos/consultar-dados-de-imoveis-rurais-na-plataforma-meu-imovel-rural">Serviço federal de consulta de imóveis rurais ↗</a>
+        </aside>
+        <p class="article-date">JGG Group · Gilberto Jacob — OAB/PR 17.158</p>
+        <p>Conteúdo exclusivamente informativo. Não substitui análise jurídica individualizada.</p>
+      </section>
       <section aria-labelledby="alerta-proagro-conta-liquidacao">
         <h2 id="alerta-proagro-conta-liquidacao">Proagro passa a admitir Conta de Liquidação nas operações dos agentes</h2>
         <p class="article-date"><time datetime="2026-12-07">07/12/2026</time></p>
