@@ -19,7 +19,7 @@ const editorial = radar.find(({ slug }) => slug === alert.editorialSlug);
       {editorial && <p><a class="agro-text-link" href={`/radar/${editorial.slug}`}>Ler o editorial da JGG →</a></p>}
       <h2>Situação conferida em {alert.checkedLabel}</h2>
       <p>O PLV nº 16/2026, originado da MP nº 1.376/2026, foi sancionado em 7 de dezembro. A Lei nº 15.577/2026 entrou em vigor no dia 8, data da publicação. A Presidência vetou os §§ 10 e 12 do art. 1º e o art. 11. O Congresso registrou o veto em 8 de dezembro como Veto nº 60/2026, que segue em tramitação.</p>
-      <p><strong>Questão prática.</strong> A publicação já permite contratar pelas novas regras? A lei autoriza a criação das linhas, cujas condições dependem de regulamentação do Conselho Monetário Nacional. O prazo de até 120 dias previsto no art. 1º, § 4º, IV, conta da regulamentação, quando se trata da linha desse artigo.</p>
+      <p><strong>Questão prática.</strong> A publicação já permite contratar pelas novas regras? A lei autoriza a criação das linhas, cujas condições dependem de regulamentação do Conselho Monetário Nacional. Na linha do art. 1º, o prazo de contratação é de até 120 dias contados dessa regulamentação (§ 4º, IV).</p>
       <h2>Principais andamentos</h2>
       <ul>
         {alert.history.map((entry) => <li><time datetime={entry.date}>{entry.label}</time> · {entry.description}</li>)}
@@ -49,10 +49,10 @@ const editorial = radar.find(({ slug }) => slug === alert.editorialSlug);
         <p>Conteúdo exclusivamente informativo. Não substitui análise jurídica individualizada.</p>
       </section>
       <section aria-labelledby="alerta-pl-3517-2024-credito-rural">
-        <h2 id="alerta-pl-3517-2024-credito-rural">Comissão do Senado adia análise de proposta sobre crédito rural e incêndios</h2>
+        <h2 id="alerta-pl-3517-2024-credito-rural">Comissão do Senado concede vista a projeto sobre incêndios em áreas rurais</h2>
         <p class="article-date"><time datetime="2026-12-08">08/12/2026</time></p>
-        <p>Em 8 de dezembro de 2026, a Comissão de Meio Ambiente do Senado leu o relatório do PL 3517/2024 e concedeu prazo para os senadores examinarem o texto. A comissão também aprovou requerimentos para uma audiência pública sobre a matéria.</p>
-        <p><strong>Questão prática.</strong> A reunião abriu uma linha de crédito para prevenir incêndios? O texto proposto pelo relator permitiria ao poder público oferecer crédito rural especial a produtores que adotem medidas de prevenção e combate a incêndios. A proposta ainda tramita e a reunião não alterou as regras de contratação.</p>
+        <p>Em 8 de dezembro de 2026, a Comissão de Meio Ambiente do Senado leu o relatório sobre o PL 3517/2024, que propõe incluir o incêndio em lavoura, pastagem, mata ou floresta entre os crimes hediondos, e concedeu vista coletiva. A comissão também aprovou dois requerimentos de audiência pública para instruir a matéria.</p>
+        <p><strong>Questão prática.</strong> O substitutivo trata de crédito rural? O texto proposto pelo relator acrescenta à Lei nº 8.171/1991 o art. 52-A, pelo qual o poder público poderia assegurar crédito rural especial a produtores que adotem medidas de prevenção e combate a incêndios. A proposta ainda tramita e a reunião não alterou as regras de contratação.</p>
         <aside class="article-sources">
           <strong>Fontes oficiais</strong>
           <a href="https://legis.senado.leg.br/atividade/comissoes/comissao/50/reuniao/15150/item/113608">Resultado do item na reunião da Comissão de Meio Ambiente ↗</a>

@@ -3,7 +3,7 @@ export const currentAlert = {
   title: 'Lei da renegociação de dívidas rurais é publicada com veto parcial',
   date: '2026-12-09',
   dateLabel: '9 dez 2026',
-  description: 'O veto parcial à Lei nº 15.577/2026 tramita no Congresso como Veto nº 60/2026. As linhas de renegociação dependem de regulamentação do Conselho Monetário Nacional.',
+  description: 'O veto parcial à Lei nº 15.577/2026 tramita no Congresso como Veto nº 60/2026.',
   checkedLabel: '09/12/2026',
   status: 'Lei em vigor desde 8/12/2026. A contratação das linhas depende da regulamentação do Conselho Monetário Nacional.',
   history: [

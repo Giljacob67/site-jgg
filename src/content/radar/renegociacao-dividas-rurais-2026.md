@@ -19,6 +19,8 @@ sources:
     url: "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175190"
   - label: "Tramitação do Veto nº 60/2026 no Congresso Nacional"
     url: "https://www.congressonacional.leg.br/materias/vetos/-/veto/detalhe/18849"
+  - label: "Constituição Federal, art. 66, §§ 4º e 5º"
+    url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art66"
 ---
 
 **Atualizado em 9 de dezembro de 2026.** O PLV nº 16/2026, originado da MP nº 1.376/2026, foi sancionado com veto parcial em 7 de dezembro. A Lei nº 15.577/2026 entrou em vigor no dia 8, com a publicação no Diário Oficial da União. A lei autoriza linhas para liquidar ou amortizar determinadas dívidas rurais. A contratação depende da regulamentação do Conselho Monetário Nacional (CMN).
@@ -34,10 +36,10 @@ Na regra geral do art. 1º, § 1º, o produtor rural ou a cooperativa de produç
 A Mensagem nº 943/2026 registra três vetos:
 
 - **Art. 1º, § 10.** Ficou de fora a previsão que estendia à composição de dívidas as condições de risco, juros e limites aplicáveis às operações de investimento dos fundos constitucionais de financiamento.
-- **Art. 1º, § 12.** Ficou de fora a previsão que incluía expressamente operações de crédito, inclusive certas Cédulas de Crédito Bancário (CCB) contratadas até 31 de dezembro de 2025, cujos recursos foram usados para liquidar, amortizar ou renegociar crédito rural ou CPR. Desse modo, o parágrafo aprovado pelo Congresso não serve de base para o enquadramento de uma CCB. A análise de cada operação deve partir das hipóteses que constam da lei publicada e da regulamentação aplicável.
+- **Art. 1º, § 12.** Ficou de fora a previsão que incluía expressamente operações de crédito, inclusive certas Cédulas de Crédito Bancário (CCB) contratadas até 31 de dezembro de 2025, cujos recursos foram usados para liquidar, amortizar ou renegociar crédito rural ou CPR. Enquanto o veto for mantido, esse parágrafo não serve de base para o enquadramento de uma CCB. A análise de cada operação deve partir das hipóteses que constam da lei publicada e da regulamentação aplicável.
 - **Art. 11.** Foi vetada a revogação expressa da MP nº 1.376/2026. A mensagem fundamenta o veto no art. 62, § 12, da Constituição e afirma que, com a entrada em vigor da lei de conversão, a MP deixa de vigorar como ato autônomo.
 
-O Congresso Nacional registrou o veto parcial em 8 de dezembro como Veto nº 60/2026. Em 9 de dezembro, ele seguia em tramitação. Os dispositivos vetados continuam fora do texto em vigor.
+O Congresso Nacional registrou o veto parcial em 8 de dezembro como Veto nº 60/2026. Em 9 de dezembro, ele seguia em tramitação. Os dispositivos vetados estão fora do texto em vigor e só voltam a integrá-lo se o Congresso derrubar o veto (Constituição, art. 66, §§ 4º e 5º).
 
 ## Quando começa a contar o prazo de contratação?
 
