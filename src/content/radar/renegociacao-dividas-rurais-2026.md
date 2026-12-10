@@ -3,7 +3,7 @@ title: "Renegociação de dívidas rurais após a Lei nº 15.577/2026"
 summary: "A lei autoriza linhas para compor dívidas rurais, condicionadas à regulamentação do CMN. Veja como conferir os contratos e o que ficou de fora com os vetos."
 category: Crédito rural
 dateIso: "2026-11-19"
-modifiedDate: "2026-12-09"
+modifiedDate: "2026-12-10"
 featuredFrom: "2026-11-19"
 status: approved
 level: Editorial
@@ -19,11 +19,13 @@ sources:
     url: "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175190"
   - label: "Tramitação do Veto nº 60/2026 no Congresso Nacional"
     url: "https://www.congressonacional.leg.br/materias/vetos/-/veto/detalhe/18849"
+  - label: "Calendário do Veto nº 60/2026, de 9 de dezembro"
+    url: "https://legis.senado.gov.br/sdleg-getter/documento/download/87a38fc5-3f99-4669-a602-aa5b204df3f9?disposition=inline"
   - label: "Constituição Federal, art. 66, §§ 4º e 5º"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art66"
 ---
 
-**Atualizado em 9 de dezembro de 2026.** O PLV nº 16/2026, originado da MP nº 1.376/2026, foi sancionado com veto parcial em 7 de dezembro. A Lei nº 15.577/2026 entrou em vigor no dia 8, com a publicação no Diário Oficial da União. A lei autoriza linhas para liquidar ou amortizar determinadas dívidas rurais. A contratação depende da regulamentação do Conselho Monetário Nacional (CMN).
+**Atualizado em 10 de dezembro de 2026.** O PLV nº 16/2026, originado da MP nº 1.376/2026, foi sancionado com veto parcial em 7 de dezembro. A Lei nº 15.577/2026 entrou em vigor no dia 8, com a publicação no Diário Oficial da União. A lei autoriza linhas para liquidar ou amortizar determinadas dívidas rurais. A contratação depende da regulamentação do Conselho Monetário Nacional (CMN).
 
 ## Quais contratos podem ser examinados pela nova lei?
 
@@ -39,7 +41,7 @@ A Mensagem nº 943/2026 registra três vetos:
 - **Art. 1º, § 12.** Ficou de fora a previsão que incluía expressamente operações de crédito, inclusive certas Cédulas de Crédito Bancário (CCB) contratadas até 31 de dezembro de 2025, cujos recursos foram usados para liquidar, amortizar ou renegociar crédito rural ou CPR. Enquanto o veto for mantido, esse parágrafo não serve de base para o enquadramento de uma CCB. A análise de cada operação deve partir das hipóteses que constam da lei publicada e da regulamentação aplicável.
 - **Art. 11.** Foi vetada a revogação expressa da MP nº 1.376/2026. A mensagem fundamenta o veto no art. 62, § 12, da Constituição e afirma que, com a entrada em vigor da lei de conversão, a MP deixa de vigorar como ato autônomo.
 
-O Congresso Nacional registrou o veto parcial em 8 de dezembro como Veto nº 60/2026. Em 9 de dezembro, ele seguia em tramitação. Os dispositivos vetados estão fora do texto em vigor e só voltam a integrá-lo se o Congresso derrubar o veto (Constituição, art. 66, §§ 4º e 5º).
+O Congresso Nacional recebeu o Veto nº 60/2026 em 9 de dezembro. O calendário oficial indica que, se o veto ainda estiver pendente em 18 de fevereiro de 2027, ele passa a bloquear as demais deliberações das sessões conjuntas. Essa data não marca uma votação. Os dispositivos vetados estão fora do texto em vigor e só voltam a integrá-lo se o Congresso derrubar o veto (Constituição, art. 66, §§ 4º e 5º).
 
 ## Quando começa a contar o prazo de contratação?
 

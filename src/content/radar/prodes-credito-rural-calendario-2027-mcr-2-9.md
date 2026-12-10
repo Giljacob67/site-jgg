@@ -3,6 +3,7 @@ title: "Prodes e crédito rural: o calendário a partir de 4 de janeiro de 2027 
 summary: "A consulta obrigatória ao Prodes/BiomasBR no crédito rural começa em 4 de janeiro de 2027 para imóveis acima de 15 módulos fiscais. Entenda o cronograma escalonado da Resolução CMN nº 5.303/2026, os 5 documentos previstos no MCR 2-9-18 e o risco de desclassificação contratual."
 category: "Ambiental"
 dateIso: "2026-12-07"
+modifiedDate: "2026-12-10"
 status: "approved"
 level: "Editorial"
 source: "JGG Insights · Direito Agrário e Crédito Rural"
@@ -10,6 +11,8 @@ notice: |-
   Conteúdo geral e informativo, elaborado em conformidade com o Provimento nº 205/2021 do CFOAB. Não constitui consulta, parecer ou recomendação jurídica para um caso concreto.
   JGG Group · Gilberto Jacob — OAB/PR 17.158 · jgggroup.com.br
 sources:
+  - label: "Ministério do Meio Ambiente: orientação de acesso aos dados do MCR"
+    url: "https://www.gov.br/mma/pt-br/assuntos/controle-ao-desmatamento-queimadas-e-ordenamento-ambiental-territorial/controle-do-desmatamento-1/atendimento-ao-manual-de-credito-rural"
   - label: "Resolução CMN nº 5.303, de 12 de maio de 2026 (publicada no DOU de 14/05/2026, Seção 1, p. 27 — altera MCR 2-9, itens 17 e 18, e inclui item 17-A; em vigor)"
     url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+CMN&numero=5303"
   - label: "Resolução CMN nº 5.268, de 18 de dezembro de 2025 (publicada no DOU de 22/12/2025, Seção 1, p. 226 — altera MCR 2-9, itens 4, 5-A, 8, 15, 17 e 19; em vigor desde 02/01/2026)"
@@ -37,6 +40,8 @@ A identificação do imóvel utiliza os dados registrados no **Sicar** (MCR 2-9-
 - **4 de janeiro de 2027:** imóveis rurais com área **superior a 15 módulos fiscais**;
 - **1º de julho de 2027:** imóveis rurais com área **superior a 4 e de até 15 módulos fiscais**;
 - **3 de janeiro de 2028:** imóveis rurais com área de **até 4 módulos fiscais** — prazo estendido também, pelo **MCR 2-9-17-A**, aos imóveis ocupados por assentamentos da reforma agrária e por povos e comunidades tradicionais quando o CAR corresponder ao perímetro de uso coletivo.
+
+**Consulta aos dados.** O MMA indica o [painel do CAR na plataforma TerraBrasilis](https://terrabrasilis.dpi.inpe.br/app/prodes/mcr/) e informa que os links antigos serão descontinuados em 10 de dezembro de 2026. Os dados disponibilizados pelo ministério nessa página contemplam imóveis acima de 15 módulos fiscais.
 
 ## Os cinco documentos previstos no MCR 2-9-18
 
