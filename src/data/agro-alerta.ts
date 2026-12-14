@@ -4,7 +4,7 @@ export const currentAlert = {
   date: '2026-12-10',
   dateLabel: '10 dez 2026',
   description: 'O Congresso recebeu o Veto nº 60/2026 em 9 de dezembro. Se ainda estiver pendente em 18 de fevereiro de 2027, o veto passa a bloquear as demais deliberações das sessões conjuntas.',
-  checkedLabel: '11/12/2026',
+  checkedLabel: '14/12/2026',
   status: 'Lei em vigor desde 8/12/2026. A contratação das linhas depende da regulamentação do Conselho Monetário Nacional.',
   history: [
     { date: '2026-12-09', label: '09/12/2026', description: 'O Congresso recebeu o Veto nº 60/2026 e registrou o calendário de tramitação.' },
